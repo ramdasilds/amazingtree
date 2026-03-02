@@ -1,6 +1,5 @@
 import turtle
-
-t = turtle.Turtle()   # () lagana zaroori hai
+t = turtle.Turtle()  
 screen = turtle.Screen()
 
 screen.bgcolor('black')
@@ -10,7 +9,6 @@ t.left(90)
 t.backward(100)
 t.speed(0)
 t.shape('turtle')
-
 def tree(i):
     if i < 10:
         return
